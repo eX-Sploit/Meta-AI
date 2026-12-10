@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/session-start.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/session-start.ps1",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/session-end.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/session-end.ps1",
+        "cwd": ".",
+        "timeoutSec": 30
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/log-prompt.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/log-prompt.ps1",
+        "cwd": ".",
+        "timeoutSec": 5
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/pre-tool-check.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/pre-tool-check.ps1",
+        "cwd": ".",
+        "timeoutSec": 15
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/post-tool-log.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/post-tool-log.ps1",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ],
+    "errorOccurred": [
+      {
+        "type": "command",
+        "bash": ".github/hooks/<hook-name>/scripts/error-handler.sh",
+        "powershell": ".github/hooks/<hook-name>/scripts/error-handler.ps1",
+        "cwd": ".",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

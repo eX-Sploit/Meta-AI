@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "meta",
+  "version": "1.0.0",
+  "description": "Create and update custom agents, skills, plugins, hooks, and project guidance.",
+  "author": {
+    "name": "Rani Rafid"
+  },
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Meta",
+        "shortDescription": "Create agents, skills, plugins, and hooks.",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
